@@ -10,4 +10,5 @@ int main(){
         }
     }
     cout<<"Minimum : "<<min<<endl;
+    return 0;
 }
