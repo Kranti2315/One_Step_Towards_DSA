@@ -1,0 +1,6 @@
+# Compiled C++ files
+*.exe
+*.o
+
+# VS Code settings
+.vscode/
